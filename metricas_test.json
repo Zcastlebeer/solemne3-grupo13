@@ -1,0 +1,74 @@
+{
+  "modelo_elegido": "Random Forest (Pipeline con balanceo de clases)",
+  "semilla": 13,
+  "n_train": 6843,
+  "n_test": 2934,
+  "metricas_test": {
+    "Modelo": "Alternativo (Random Forest)",
+    "Accuracy": 0.8885,
+    "Precision (Compra=1)": 0.6135,
+    "Recall (Compra=1)": 0.7729,
+    "F1-score (Compra=1)": 0.6841,
+    "ROC-AUC": 0.9239
+  },
+  "metricas_base": {
+    "Modelo": "Línea Base (Árbol prof. 3)",
+    "Accuracy": 0.8589,
+    "Precision (Compra=1)": 0.53,
+    "Recall (Compra=1)": 0.8493,
+    "F1-score (Compra=1)": 0.6527,
+    "ROC-AUC": 0.9161
+  },
+  "matriz_confusion": [
+    [
+      2253,
+      223
+    ],
+    [
+      104,
+      354
+    ]
+  ],
+  "top_importancias": [
+    {
+      "Variable": "num__PageValues",
+      "Importancia": 0.38188968857869293
+    },
+    {
+      "Variable": "num__ExitRates",
+      "Importancia": 0.07539413758646168
+    },
+    {
+      "Variable": "num__ProductRelated_Duration",
+      "Importancia": 0.05788355419935485
+    },
+    {
+      "Variable": "num__Total_Duration",
+      "Importancia": 0.05748848751164702
+    },
+    {
+      "Variable": "num__Avg_Duration_Per_Page",
+      "Importancia": 0.043776684818061955
+    },
+    {
+      "Variable": "num__BounceRates",
+      "Importancia": 0.04324950114115658
+    },
+    {
+      "Variable": "num__ProductRelated",
+      "Importancia": 0.04178447507895157
+    },
+    {
+      "Variable": "num__Total_Pages",
+      "Importancia": 0.04144482774709284
+    },
+    {
+      "Variable": "num__Administrative_Duration",
+      "Importancia": 0.03399170959889239
+    },
+    {
+      "Variable": "cat__Month_Nov",
+      "Importancia": 0.030426972223940744
+    }
+  ]
+}
